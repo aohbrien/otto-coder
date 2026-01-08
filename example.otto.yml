@@ -1,0 +1,8 @@
+project:
+  gitlab: https://gitlab.int.obrien.io/homelab/otto-coder
+quality_checks:
+  - name: formatting
+    check: black -l 100 --check .
+    command: black -l 100 .
+  - name: linting
+    check: 
